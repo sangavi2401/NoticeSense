@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Successful - NoticeSense</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>NoticeSense</h1>
+
+        <h2>Notice Uploaded Successfully!</h2>
+
+        <p>Your uploaded file:</p>
+
+        <h3>{{ filename }}</h3>
+
+        <p>We are ready to understand your notice.</p>
+
+        <a href="/">Upload Another Notice</a>
+
+    </div>
+
+</body>
+</html>

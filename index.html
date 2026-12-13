@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NoticeSense</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>NoticeSense</h1>
+
+        <h2>Intelligent College Notice Understanding System</h2>
+
+        <p>Understand lengthy college notices easily!</p>
+
+        <form action="/upload" method="POST" enctype="multipart/form-data">
+
+            <input
+                type="file"
+                name="notice"
+                accept=".pdf,.jpg,.jpeg,.png"
+                required
+            >
+
+            <br><br>
+
+            <button type="submit">Upload Notice</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
